@@ -21,7 +21,7 @@ The following **optional** features are implemented:
 - [ ] User can toggle between different word lists
 - [ ] User can see the 'correctness' of their guess through colors on the word 
 - [x] User sees a visual change after guessing the correct word
-- [ ] User can tap a 'Reset' button to get a new word and clear previous guesses
+- [x] User can tap a 'Reset' button to get a new word and clear previous guesses
 - [x] User will get an error message if they input an invalid guess
 - [x] User can see a 'streak' record of how many words they've guessed correctly.
 
