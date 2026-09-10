@@ -5,7 +5,7 @@ Submitted by: **Adaeze Ufomadu**
 
 **WordMe** is an android app that recreates a simple version of the popular word game [Wordle](https://www.nytimes.com/games/wordle/index.html). 
 
-Time spent: **8** hours spent in total
+Time spent: **25** hours spent in total
 
 ## Required Features
 
