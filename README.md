@@ -40,6 +40,12 @@ Here's a walkthrough of implemented user stories:
 
 GIF created with [ScreenToGif](https://www.screentogif.com/)
 
+## Image
+
+Here's a screenshot of the game when you've succesfully guessed the word:
+
+<img src='Project 1-WordMe SS.gif' title='Winning Game Image' width='300' alt='Win Image' />
+
 ## Notes
 
 A few things that took some working through:
